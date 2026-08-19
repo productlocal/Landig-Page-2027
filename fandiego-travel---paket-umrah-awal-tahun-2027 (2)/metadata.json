@@ -1,0 +1,6 @@
+{
+  "name": "Fandiego Travel - Paket Umrah Awal Tahun 2027",
+  "description": "Landing page resmi Fandiego Travel untuk Paket Umrah Awal Tahun 2027 dengan foto Masjidil Haram, Masjid Nabawi, dan informasi jadwal keberangkatan lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
